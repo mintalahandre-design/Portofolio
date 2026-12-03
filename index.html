@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Web Desain</title>
+  <meta name="description" content="Portofolio resmi hasil karya web desain responsif, modern, dan siap membantu bisnis Anda tampil profesional." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Navigasi Utama -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand-link" aria-label="Beranda Portofolio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+            <path d="M3 9h18"></path>
+            <path d="M9 21V9"></path>
+          </svg>
+        </span>
+        <span class="brand-name" id="nav-brand-name"></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Halaman">
+        <a href="#beranda" class="nav-item">Beranda</a>
+        <a href="#karya" class="nav-item">Karya</a>
+        <a href="#layanan" class="nav-item">Layanan</a>
+        <a href="#kontak" class="nav-item">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#kontak" class="btn btn-primary btn-sm desktop-only-cta">Konsultasi</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Drawer Menu Mobile -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav-list" aria-label="Navigasi Mobile">
+        <a href="#beranda" class="mobile-nav-link">Beranda</a>
+        <a href="#karya" class="mobile-nav-link">Hasil Karya</a>
+        <a href="#layanan" class="mobile-nav-link">Layanan</a>
+        <a href="#kontak" class="mobile-nav-link">Hubungi Kami</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Bagian Hero & Metrik Ringkas -->
+    <section class="hero-section" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-pill" id="availability-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="availability-text"></span>
+          </div>
+          <p class="hero-role" id="hero-role"></p>
+          <h1 class="hero-title" id="hero-tagline"></h1>
+          <p class="hero-bio" id="hero-bio"></p>
+
+          <div class="hero-cta-group">
+            <a href="#karya" class="btn btn-primary">
+              <span>Lihat Hasil Karya</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#kontak" class="btn btn-secondary">Konsultasi Proyek</a>
+          </div>
+        </div>
+
+        <div class="hero-summary-card">
+          <div class="summary-card-header">
+            <span class="summary-label">Ringkasan Layanan &amp; Kinerja</span>
+            <span class="summary-location" id="hero-location"></span>
+          </div>
+          <!-- Grid Metrik 3 Kolom Kompak (Anti-Tumpuk Vertikal) -->
+          <div class="stats-grid" id="stats-grid" aria-label="Statistik Portofolio"></div>
+
+          <div class="workflow-preview">
+            <div class="workflow-step">
+              <span class="step-badge">01</span>
+              <div>
+                <strong>Diskusi Kebutuhan</strong>
+                <p>Pahami target bisnis dan gaya desain yang cocok.</p>
+              </div>
+            </div>
+            <div class="workflow-step">
+              <span class="step-badge">02</span>
+              <div>
+                <strong>Perancangan Visual</strong>
+                <p>Desain rapi untuk layar HP maupun laptop.</p>
+              </div>
+            </div>
+            <div class="workflow-step">
+              <span class="step-badge">03</span>
+              <div>
+                <strong>Siap Tayang</strong>
+                <p>Ringan, cepat diakses, dan terhubung ke WhatsApp.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Galeri Karya -->
+    <section class="section portfolio-section" id="karya">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Portofolio Pilihan</span>
+            <h2 class="section-title">Hasil Karya Web Desain</h2>
+            <p class="section-subtitle">Klik salah satu kartu karya untuk membaca masalah yang diselesaikan, detail pendekatan desain, dan pratinjau lengkapnya.</p>
+          </div>
+        </div>
+
+        <!-- Bar Filter Kategori & Pencarian -->
+        <div class="portfolio-controls">
+          <div class="filter-group" id="category-filters" role="tablist" aria-label="Filter Kategori Karya"></div>
+
+          <div class="search-box">
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="project-search"
+              class="search-input"
+              placeholder="Cari nama proyek atau kategori..."
+              aria-label="Cari proyek portofolio"
+            />
+          </div>
+        </div>
+
+        <!-- Grid Kartu Proyek -->
+        <div class="projects-grid" id="projects-grid" aria-live="polite"></div>
+
+        <!-- Empty State saat hasil pencarian kosong -->
+        <div class="empty-state" id="projects-empty" hidden>
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="18" x2="12" y2="21"></line>
+          </svg>
+          <h3>Karya tidak ditemukan</h3>
+          <p>Coba pilih kategori lain atau hapus kata kunci pencarian Anda.</p>
+          <button type="button" class="btn btn-secondary btn-sm" id="reset-filter-btn">Tampilkan Semua Karya</button>
+        </div>
+
+        <!-- Tombol Muat Lebih Banyak (Pagination Sisi Klien) -->
+        <div class="load-more-wrap" id="load-more-wrap" hidden>
+          <button type="button" class="btn btn-secondary" id="load-more-btn">Tampilkan Lebih Banyak Karya</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Layanan -->
+    <section class="section services-section" id="layanan">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Layanan Kami</span>
+            <h2 class="section-title">Bagaimana Saya Membantu Bisnis Anda</h2>
+            <p class="section-subtitle">Fokus pada tampilan yang jelas dibaca pengunjung, nyaman di layar HP, dan membantu meningkatkan kepercayaan calon klien.</p>
+          </div>
+        </div>
+
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- Bagian Kontak & Formulir Konsultasi WhatsApp -->
+    <section class="section contact-section" id="kontak">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-eyebrow">Mulai Diskusi</span>
+          <h2 class="section-title">Tertarik Membuat Website Serupa?</h2>
+          <p class="section-subtitle">Ceritakan gambaran singkat kebutuhan website Anda. Pesan dari formulir di samping akan langsung terformat rapi untuk dikirim ke WhatsApp.</p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+              </div>
+              <div class="contact-card-body">
+                <span class="contact-card-label">WhatsApp Langsung</span>
+                <a href="#" id="direct-wa-link" target="_blank" rel="noopener noreferrer" class="contact-card-value"></a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-card-body">
+                <span class="contact-card-label">Alamat Email</span>
+                <div class="email-row">
+                  <span id="direct-email-text" class="contact-card-value"></span>
+                  <button type="button" class="btn-copy" id="copy-email-btn">Salin</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form-card" id="consultation-form" novalidate>
+          <h3 class="form-title">Formulir Konsultasi Cepat</h3>
+          <p class="form-desc">Isi data singkat di bawah ini, lalu kirim langsung ke WhatsApp.</p>
+
+          <div class="form-field">
+            <label for="client-name">Nama Anda <span class="required-mark">*</span></label>
+            <input type="text" id="client-name" name="clientName" placeholder="Contoh: Budi Santoso" autocomplete="name" required />
+          </div>
+
+          <div class="form-field">
+            <label for="project-type">Jenis Website yang Dibutuhkan</label>
+            <select id="project-type" name="projectType">
+              <option value="Landing Page">Landing Page (Promosi Produk/Jasa)</option>
+              <option value="Company Profile">Website Company Profile</option>
+              <option value="Toko Online">Katalog / Toko Online</option>
+              <option value="Redesign Website">Redesign Website Lama</option>
+              <option value="Lainnya">Konsultasi Umum / Lainnya</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="client-message">Ceritakan Kebutuhan Singkat Anda <span class="required-mark">*</span></label>
+            <textarea id="client-message" name="clientMessage" rows="4" placeholder="Contoh: Saya ingin membuat landing page untuk usaha kuliner agar pelanggan mudah pesan lewat WhatsApp." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="submit-wa-btn">
+            <span>Kirim Pesan ke WhatsApp</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand" id="footer-brand"></p>
+      <p class="footer-note">Dirancang responsif untuk kenyamanan pengunjung di HP &amp; Desktop.</p>
+    </div>
+  </footer>
+
+  <!-- Modal Popup Detail Proyek -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Tutup detail proyek">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-preview" id="modal-preview"></div>
+
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span class="badge-category" id="modal-category"></span>
+          <span class="badge-id" id="modal-id"></span>
+          <span class="modal-year" id="modal-year"></span>
+        </div>
+
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-client" id="modal-client"></p>
+
+        <div class="modal-case-grid">
+          <div class="case-box">
+            <h4>Masalah yang Dihadapi</h4>
+            <p id="modal-problem"></p>
+          </div>
+          <div class="case-box">
+            <h4>Solusi Desain</h4>
+            <p id="modal-solution"></p>
+          </div>
+        </div>
+
+        <div class="modal-tools-wrap">
+          <span class="tools-label">Fokus &amp; Alat Desain:</span>
+          <div class="tools-list" id="modal-tools"></div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary" id="modal-order-btn">Pesan Desain Serupa</button>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="modal-demo-link" hidden>Buka Tautan Demo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wadah Notifikasi Toast Kustom -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Data & Skrip Aplikasi -->
+  <script src="data/portfolio.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
