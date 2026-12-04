@@ -15,12 +15,12 @@
 
 window.PORTFOLIO_DATA = {
   profileData: {
-    brandName: "Nama Studio / Brand Anda",
-    roleLabel: "Web Designer & Front-End Specialist",
+    brandName: "Fadhilul adib",
+    roleLabel: "Web Designer & Full-Stack Specialist",
     tagline: "Merancang Website Rapi yang Membantu Bisnis Anda Terlihat Profesional & Siap Menerima Klien",
     bio: "Saya membantu UMKM, brand lokal, dan profesional membangun tampilan website yang modern, cepat dibuka di HP, dan dirancang khusus untuk meningkatkan kepercayaan calon pelanggan.",
-    whatsappNumber: "6281234567890", // Ganti dengan nomor WA Anda (awalan 62, tanpa tanda + atau spasi)
-    emailAddress: "halo@namastudioanda.com", // Ganti dengan email aktif Anda
+    whatsappNumber: "6287857417132", // Ganti dengan nomor WA Anda (awalan 62, tanpa tanda + atau spasi)
+    emailAddress: "adibfadhilul@gmail.com", // Ganti dengan email aktif Anda
     location: "Indonesia (Tersedia untuk Proyek Remote)",
     availabilityText: "Terbuka untuk Proyek Baru",
     stats: [
