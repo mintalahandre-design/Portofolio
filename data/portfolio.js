@@ -54,17 +54,17 @@ window.PORTFOLIO_DATA = {
   projectsData: [
     {
       id: "PRJ-202612-001",
-      title: "Kopi Senja Nusantara",
+      title: "Amber Padel Club — Bandung",
       category: "Landing Page",
-      clientName: "Contoh Slot Proyek 1 (Kopi UMKM)",
+      clientName: "Amber Padel Club (Bandung)",
       year: "2026",
-      imageUrl: "", // Isi dengan path gambar, misal: "assets/images/kopi-senja.png"
-      accentColor: "#1E293B",
-      summary: "Halaman promosi kedai kopi artisan dengan katalog menu ringkas dan tombol pemesanan cepat via WhatsApp.",
-      problem: "Calon pembeli kesulitan melihat daftar menu dan harga di HP karena sebelumnya hanya memakai foto brosur yang pecah saat di-zoom.",
-      solution: "Merancang tata letak kartu menu responsif dengan foto produk menonjol, kategori minuman jelas, dan tombol pesan langsung di bagian bawah layar HP.",
-      tools: ["Figma", "HTML & CSS", "Mobile-First"],
-      demoUrl: "" // Isi dengan link demo live atau Figma jika ada
+      imageUrl: "", // Isi dengan path gambar jika sudah ada, misal: "assets/images/amber-padel.png"
+      accentColor: "#D97706",
+      summary: "Landing page klub padel di Bandung dengan info fasilitas, ulasan Google 4.9, peta lokasi, dan booking cepat via WhatsApp.",
+      problem: "Calon pemain sering kesulitan mengetahui fasilitas court, lokasi persis di Bandung Selatan, dan cara booking jadwal main secara cepat lewat HP.",
+      solution: "Merancang landing page ringan bertema Amber yang menampilkan bukti rating 4.9/5, 6 kartu fasilitas utama, ulasan pengunjung, integrasi Google Maps, dan tombol booking langsung ke WhatsApp.",
+      tools: ["HTML & CSS", "Responsive Web", "Landing Page", "WhatsApp CTA"],
+      demoUrl: "https://amber-padel-club.vercel.app/"
     },
     {
       id: "PRJ-202612-002",
